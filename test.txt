@@ -1,0 +1,1000 @@
+Khartoum;13.7
+Oslo;-3.3
+Lusaka;15.5
+Antsiranana;4.5
+Suva;28.5
+Oslo;18.3
+Lahore;32.9
+La Ceiba;27.3
+Nouakchott;32.2
+Kingston;32.3
+San Diego;21.7
+Mzuzu;12.0
+Vientiane;10.1
+Jakarta;19.6
+Zanzibar City;13.9
+Lomé;34.0
+Lisbon;7.7
+Fianarantsoa;18.7
+Whitehorse;1.8
+Zagreb;7.3
+Bulawayo;22.1
+Nouakchott;25.7
+Minsk;3.3
+Tallinn;17.8
+Tucson;17.3
+George Town;34.0
+San Diego;9.5
+Hanga Roa;29.2
+Hobart;42.9
+Tokyo;2.7
+Blantyre;14.4
+San Jose;1.1
+İzmir;9.7
+Austin;28.8
+Benghazi;14.4
+Upington;20.2
+Johannesburg;6.1
+Upington;33.3
+Nuuk;9.6
+Valletta;9.3
+Napier;12.8
+Belize City;30.0
+Halifax;-1.3
+Erbil;13.3
+Birao;26.8
+Mahajanga;30.3
+Tripoli;13.4
+Hamburg;18.9
+Tamale;40.5
+Pittsburgh;5.1
+San Antonio;17.3
+Seville;27.7
+Da Lat;25.5
+Albuquerque;17.7
+Edmonton;-0.7
+Dikson;-8.7
+Milan;18.2
+Saint Petersburg;-4.3
+Flores,  Petén;36.4
+Irkutsk;-4.4
+Algiers;23.6
+Ouagadougou;28.3
+Nakhon Ratchasima;35.2
+Anchorage;-13.3
+Monaco;21.3
+Chiang Mai;28.4
+Kuala Lumpur;32.7
+Napier;11.7
+Sochi;-2.3
+Bata;33.6
+Panama City;4.9
+Honiara;26.2
+Bishkek;16.4
+Addis Ababa;26.6
+Arkhangelsk;-5.3
+Washington, D.C.;33.4
+Abéché;42.6
+Kolkata;21.6
+Hanoi;16.0
+Havana;8.5
+Chittagong;31.7
+Oklahoma City;34.9
+Nairobi;21.3
+Karonga;31.8
+Zanzibar City;29.7
+Lodwar;29.9
+Tirana;15.8
+Copenhagen;2.0
+Moncton;-4.2
+Nairobi;19.0
+Belgrade;12.5
+Niamey;26.6
+Tokyo;9.7
+Anadyr;-19.6
+Lake Tekapo;9.9
+Birao;34.2
+Mandalay;32.9
+Sarajevo;9.1
+Darwin;25.9
+Garoua;26.9
+Ghanzi;21.0
+Ifrane;-6.2
+Dhaka;36.3
+Madrid;20.5
+St. Louis;8.6
+Ngaoundéré;3.9
+Kyiv;2.3
+Copenhagen;4.2
+Kyoto;8.1
+Port Sudan;36.6
+Omaha;21.6
+Nashville;21.2
+Surabaya;32.6
+Pittsburgh;0.1
+Sokoto;36.3
+San José;17.9
+Hiroshima;-1.9
+Launceston;1.3
+Phnom Penh;26.0
+Baghdad;12.8
+Petropavlovsk-Kamchatsky;1.4
+Dikson;1.5
+Brazzaville;40.1
+Auckland;10.4
+Alexandria;23.2
+Phoenix;10.0
+Dampier;39.2
+Lubumbashi;31.9
+Harbin;-4.2
+Darwin;27.4
+Lake Havasu City;33.4
+Alexandria;15.6
+Niigata;23.1
+Mek'ele;16.5
+Stockholm;-8.6
+Tabora;16.3
+New Orleans;9.9
+Tel Aviv;22.3
+Warsaw;17.8
+Valencia;25.9
+Livingstone;14.0
+Barcelona;23.1
+Ankara;13.6
+Fianarantsoa;20.5
+Tashkent;15.0
+Austin;11.4
+Kampala;23.7
+Nouadhibou;34.4
+Ouarzazate;20.3
+Darwin;38.8
+Sydney;4.9
+Wrocław;7.1
+Murmansk;-3.7
+New York City;27.9
+Surabaya;46.8
+Abéché;17.9
+Dushanbe;17.8
+Algiers;24.1
+Medan;14.3
+Bordeaux;18.3
+Lake Havasu City;39.5
+Da Nang;37.3
+Auckland;6.1
+Gaborone;20.4
+Valencia;-2.4
+Mek'ele;21.5
+Kabul;-13.6
+Vladivostok;13.2
+Bratislava;8.0
+San Salvador;13.2
+Yerevan;14.7
+Lake Tekapo;3.6
+Ngaoundéré;34.9
+Memphis;8.1
+Chongqing;-1.6
+Oranjestad;45.7
+Cabo San Lucas;17.2
+Surabaya;24.6
+Brisbane;26.6
+Cotonou;31.4
+Nouadhibou;28.7
+Tamale;23.8
+Toamasina;28.8
+Lyon;24.2
+Cotonou;31.9
+Conakry;12.8
+Virginia Beach;16.2
+Darwin;30.5
+Barcelona;24.6
+Malabo;32.5
+Lviv;20.1
+Kyoto;2.8
+Managua;24.4
+Ghanzi;30.7
+Kankan;42.8
+Birao;23.7
+San Salvador;30.9
+Port Moresby;23.8
+Cairns;34.1
+Guangzhou;23.2
+Kuala Lumpur;21.7
+Kabul;9.7
+Las Vegas;19.8
+Whitehorse;20.5
+Odesa;14.2
+Murmansk;-1.8
+Port Vila;16.7
+Tromsø;3.9
+Launceston;37.4
+Brussels;17.7
+Suwałki;-17.1
+Burnie;23.9
+Valencia;13.6
+New York City;31.8
+Whitehorse;-13.2
+Tokyo;26.0
+Copenhagen;14.5
+Cairns;25.3
+London;23.2
+Hamilton;19.2
+Portland (OR);25.9
+Miami;12.9
+Minsk;3.6
+Riga;-2.6
+Cotonou;25.4
+Stockholm;18.1
+Moscow;9.1
+Ahvaz;18.8
+Irkutsk;3.0
+Denpasar;27.8
+Odienné;20.9
+El Paso;23.4
+George Town;16.3
+Ho Chi Minh City;22.4
+Tamale;35.2
+Hamburg;6.7
+Melbourne;15.3
+Kansas City;21.9
+Havana;20.8
+New Delhi;33.4
+Baku;25.6
+Rostov-on-Don;10.6
+Marseille;32.1
+Barcelona;19.5
+Malé;27.5
+Monterrey;8.1
+Warsaw;18.3
+Saint-Pierre;1.1
+Lubumbashi;26.3
+Mexicali;35.4
+Nairobi;14.3
+Dolisie;22.8
+Boise;19.4
+Malé;12.5
+Thiès;24.6
+Pyongyang;24.4
+Cracow;-1.8
+Fresno;18.9
+Novosibirsk;2.5
+Tashkent;18.2
+İzmir;9.2
+Istanbul;1.7
+Marrakesh;1.3
+Jos;22.2
+Bilbao;16.0
+Douala;35.6
+Tirana;5.4
+Mango;27.8
+Dili;40.6
+Honiara;25.4
+Salt Lake City;19.8
+Hiroshima;21.9
+Chittagong;48.1
+Addis Ababa;19.3
+Colombo;31.2
+Baguio;31.8
+Nakhon Ratchasima;38.3
+Antsiranana;15.8
+Anadyr;-7.7
+Dallas;13.7
+Bissau;40.7
+Veracruz;22.4
+New Orleans;12.8
+Gangtok;18.1
+Monaco;22.5
+Singapore;27.5
+Hiroshima;27.1
+Saskatoon;2.4
+Madrid;-3.6
+Nashville;6.6
+Seville;35.6
+Maputo;22.3
+Fresno;2.7
+Sana'a;8.1
+Surabaya;33.3
+Tunis;22.4
+Chittagong;22.5
+Bamako;22.9
+N'Djamena;22.0
+Bulawayo;8.4
+Kabul;-7.4
+Ürümqi;0.2
+Douala;29.1
+Anadyr;-7.7
+Bridgetown;21.7
+Thiès;16.9
+Yangon;-3.5
+Andorra la Vella;11.0
+N'Djamena;35.4
+Gagnoa;28.0
+Ouahigouya;42.3
+Blantyre;24.9
+Tehran;20.4
+Johannesburg;-1.4
+Dampier;24.1
+Prague;13.9
+Petropavlovsk-Kamchatsky;0.7
+Seville;-4.4
+Bergen;16.8
+Palermo;14.1
+Karonga;40.3
+Istanbul;23.4
+Luanda;30.0
+Belgrade;11.8
+Kano;40.5
+New York City;15.1
+Santo Domingo;31.1
+Copenhagen;-8.2
+Monterrey;27.7
+Dakar;44.4
+Alice Springs;25.0
+Las Palmas de Gran Canaria;36.7
+Jayapura;41.9
+Erbil;27.8
+Palm Springs;35.8
+Luxembourg City;12.2
+Budapest;3.1
+Dubai;29.8
+Madrid;16.2
+Los Angeles;18.1
+Libreville;11.0
+Moscow;-1.8
+Honiara;29.0
+Accra;13.3
+Pointe-Noire;18.0
+Manama;34.4
+Frankfurt;-5.3
+Khartoum;14.4
+Lahore;23.1
+Valencia;16.4
+Chiang Mai;23.5
+Hamilton;6.0
+Gagnoa;22.2
+Anchorage;-8.0
+Budapest;7.7
+Muscat;18.6
+Mzuzu;4.0
+Mahajanga;22.6
+Changsha;10.5
+Saskatoon;11.0
+Astana;17.6
+Libreville;8.0
+Bamako;37.2
+Helsinki;3.2
+Harare;14.7
+Abéché;31.5
+Kansas City;11.3
+Managua;37.1
+Cracow;0.5
+Atlanta;28.3
+Mogadishu;27.0
+Baltimore;27.5
+Birao;4.7
+Abéché;20.1
+Marseille;18.0
+Mango;23.0
+Kumasi;37.5
+Houston;15.8
+Johannesburg;14.4
+Lubumbashi;22.0
+Novosibirsk;-3.5
+Shanghai;29.4
+Lisbon;21.3
+Rome;9.9
+Lahore;16.9
+La Ceiba;6.2
+Memphis;23.5
+Tucson;23.8
+Hanoi;29.8
+Bucharest;9.2
+Dampier;26.8
+Surabaya;22.1
+San Antonio;20.2
+Nuuk;10.8
+Livingstone;11.2
+Yellowknife;13.1
+Salt Lake City;6.8
+Thiès;37.1
+Baghdad;14.5
+Milan;19.4
+Kampala;31.9
+Vilnius;2.5
+Prague;9.5
+Blantyre;20.1
+Panama City;36.8
+Hong Kong;23.0
+Murmansk;-12.9
+Ouahigouya;42.4
+Seoul;2.8
+Reggane;23.6
+Accra;24.6
+Oulu;15.7
+Antsiranana;21.3
+Kinshasa;20.0
+Zagreb;10.3
+Bouaké;27.3
+Indianapolis;11.8
+Timbuktu;32.7
+Milwaukee;-2.2
+Brussels;45.9
+Antananarivo;20.0
+Santo Domingo;25.8
+Reykjavík;2.1
+Sydney;10.5
+Dili;31.7
+Garissa;22.3
+Fairbanks;-7.0
+Oranjestad;31.0
+Atlanta;28.1
+Sana'a;9.6
+Abha;13.2
+Ho Chi Minh City;36.2
+Seoul;21.7
+Singapore;15.9
+Dili;40.8
+Rangpur;9.9
+Port Sudan;33.9
+Cracow;15.1
+Kandi;22.2
+Oslo;13.6
+Bujumbura;32.5
+Ouarzazate;20.2
+Maputo;26.1
+Baltimore;22.1
+Montreal;1.8
+Pointe-Noire;8.6
+Memphis;20.8
+Mexicali;10.5
+Yerevan;11.1
+Bissau;24.3
+Kumasi;36.8
+Baghdad;24.4
+Makassar;33.2
+Monaco;9.2
+Durban;33.5
+Madrid;32.4
+Mek'ele;12.4
+St. Louis;12.3
+Dublin;9.6
+Rostov-on-Don;9.0
+Antsiranana;25.5
+Austin;31.6
+Boston;-6.5
+Villahermosa;16.7
+Las Vegas;15.7
+Ho Chi Minh City;17.6
+Bordeaux;22.0
+Bratislava;13.9
+Oklahoma City;14.3
+Brazzaville;33.2
+Philadelphia;25.1
+Hamburg;19.4
+Accra;22.5
+Phnom Penh;21.8
+La Paz;11.3
+San José;20.2
+Bissau;20.8
+Ljubljana;14.7
+Antananarivo;28.8
+Tampa;21.2
+Alice Springs;20.6
+Charlotte;-4.4
+Palm Springs;4.1
+Harbin;-2.9
+Bilbao;15.0
+Lisbon;20.0
+Jerusalem;22.8
+Shanghai;11.9
+Las Vegas;24.1
+Zürich;8.1
+Damascus;19.9
+El Paso;15.3
+Miami;-4.1
+Burnie;14.2
+Thessaloniki;31.6
+Monaco;11.9
+Podgorica;15.2
+Lhasa;3.6
+Belize City;42.1
+San José;34.3
+Tabora;9.1
+Melbourne;15.1
+Hamilton;10.2
+Milan;21.4
+Roseau;28.9
+San Salvador;10.1
+Las Vegas;15.9
+Perth;12.2
+London;14.5
+Livingstone;18.5
+La Paz;24.4
+Conakry;19.1
+Chittagong;29.7
+Mexicali;24.6
+Hamilton;25.0
+Chicago;-0.8
+Detroit;-2.9
+Fairbanks;-5.4
+Palmerston North;8.2
+Harbin;9.9
+Austin;19.1
+Bloemfontein;27.0
+Nairobi;6.2
+Baku;3.2
+Banjul;35.1
+Changsha;21.2
+Rabat;20.2
+Flores,  Petén;22.6
+Zürich;-4.6
+Kunming;35.7
+Indianapolis;14.4
+Monterrey;8.8
+Garoua;34.5
+Erzurum;-3.9
+Bilbao;8.2
+El Paso;9.7
+Tromsø;12.9
+Adelaide;15.6
+New Orleans;17.5
+Damascus;19.3
+Tbilisi;3.5
+Valencia;15.6
+Pretoria;16.8
+Paris;11.4
+Vladivostok;10.3
+Andorra la Vella;17.5
+Garissa;37.4
+Indianapolis;-14.2
+San Juan;18.8
+Anadyr;-18.0
+Oslo;10.3
+Ghanzi;32.1
+Warsaw;14.6
+Saint Petersburg;14.5
+Bangui;23.0
+Andorra la Vella;27.3
+Chișinău;19.2
+Monaco;10.0
+Edmonton;4.4
+Ségou;33.8
+Mexicali;22.0
+Kyoto;8.7
+Sydney;24.6
+Houston;38.9
+Madrid;17.1
+Tel Aviv;11.5
+Split;2.8
+Yerevan;13.2
+Kano;17.8
+Cotonou;22.8
+Monterrey;20.2
+Cairns;26.7
+Almaty;21.8
+Bishkek;-2.0
+Kumasi;17.0
+Astana;-5.3
+Vladivostok;-1.8
+Tabora;39.8
+Dubai;20.0
+Brazzaville;35.5
+Pittsburgh;0.5
+Addis Ababa;22.9
+El Paso;29.4
+Luxembourg City;-7.7
+Tehran;39.3
+Jayapura;17.7
+Ashgabat;15.0
+Saint Petersburg;22.3
+Bata;19.2
+Arkhangelsk;6.9
+Rostov-on-Don;9.4
+Garoua;41.8
+Mumbai;39.5
+St. Louis;7.5
+Johannesburg;1.9
+Damascus;37.4
+Podgorica;14.8
+Medan;5.0
+Las Palmas de Gran Canaria;6.8
+Toliara;12.7
+Yaoundé;16.1
+Lodwar;15.6
+Shanghai;26.0
+Kuwait City;15.4
+Las Vegas;13.9
+Kyiv;16.0
+Odienné;22.7
+Mango;27.0
+Oranjestad;35.3
+Warsaw;-7.5
+Reggane;35.7
+Skopje;7.2
+Napier;-7.1
+St. John's;8.5
+Oulu;-3.8
+Milwaukee;10.2
+Nuuk;4.9
+New Delhi;26.8
+Wichita;22.5
+Zagreb;15.7
+Khartoum;25.6
+Kandi;28.7
+Yaoundé;0.3
+Medan;20.1
+Praia;-5.7
+Karonga;-3.2
+Seattle;23.7
+Warsaw;9.2
+Tunis;17.3
+Chittagong;17.3
+Johannesburg;7.8
+Thessaloniki;20.0
+Dubai;40.2
+Willemstad;29.8
+Oklahoma City;2.4
+Berlin;4.0
+Melbourne;14.1
+Johannesburg;13.4
+Cairo;24.3
+St. Louis;21.5
+Louisville;13.6
+Seattle;20.5
+Lubumbashi;27.6
+Tunis;28.2
+Ifrane;4.9
+Budapest;11.8
+Mexico City;22.6
+Odienné;30.2
+Fairbanks;-19.9
+Moscow;0.4
+Melbourne;23.7
+Denpasar;22.2
+Bloemfontein;3.4
+Brussels;24.7
+Bilbao;18.6
+Asmara;8.3
+Detroit;15.3
+Anadyr;-12.5
+Veracruz;22.0
+San Francisco;15.0
+Perth;-5.8
+Gangtok;18.1
+London;-4.2
+Santo Domingo;43.2
+Benghazi;-4.8
+Salt Lake City;13.4
+Dublin;14.5
+Wellington;28.2
+Bloemfontein;32.0
+Changsha;13.4
+Dallas;21.1
+Addis Ababa;1.0
+Dhaka;27.2
+San Francisco;-6.3
+Phnom Penh;15.3
+Novosibirsk;-12.4
+Astana;18.0
+Da Nang;15.1
+Sochi;-3.6
+Honolulu;49.3
+Jacksonville;25.6
+Bergen;-5.0
+Damascus;16.7
+Lagos;37.0
+Entebbe;31.0
+Bishkek;-1.0
+Dampier;37.2
+Batumi;13.2
+Atlanta;18.1
+Phoenix;16.0
+Bridgetown;55.9
+Mahajanga;37.8
+Lusaka;18.2
+Malabo;29.7
+Malé;47.0
+Nouakchott;35.9
+Beijing;15.1
+Winnipeg;-5.4
+Las Palmas de Gran Canaria;14.3
+Tampa;28.0
+Berlin;2.8
+Christchurch;10.9
+Minsk;-8.9
+Hong Kong;12.2
+Riga;-0.4
+Copenhagen;6.5
+Tallinn;26.4
+Palmerston North;12.6
+Ouarzazate;18.0
+Dampier;22.9
+Hobart;11.0
+Malabo;27.6
+Petropavlovsk-Kamchatsky;6.2
+St. Louis;-1.5
+Lhasa;0.3
+Upington;25.0
+Singapore;29.3
+Praia;17.1
+Wichita;-6.7
+Ouarzazate;23.3
+Barcelona;9.3
+Havana;13.3
+Kuwait City;41.1
+Moscow;11.5
+Bishkek;12.5
+Christchurch;24.5
+Batumi;5.8
+Edmonton;14.5
+Washington, D.C.;-1.6
+Tehran;9.4
+Vladivostok;-11.0
+Maputo;20.1
+Batumi;16.9
+Cairo;30.5
+Copenhagen;31.9
+Alexandria;18.4
+Kyoto;20.0
+Heraklion;20.7
+Tunis;16.6
+Durban;27.4
+Naha;19.9
+Ürümqi;4.4
+Ürümqi;22.0
+Port Moresby;39.9
+Andorra la Vella;1.9
+Port Vila;30.7
+Alice Springs;30.1
+Porto;12.6
+Shanghai;12.9
+Yerevan;38.3
+Rangpur;31.1
+Skopje;13.2
+Portland (OR);16.1
+Bilbao;16.9
+Pittsburgh;32.9
+Erbil;31.4
+Harare;39.3
+Taipei;26.1
+Kuala Lumpur;37.9
+Salt Lake City;7.0
+Athens;15.8
+Veracruz;24.8
+Rabat;19.6
+Denpasar;41.4
+Valencia;17.0
+Fairbanks;-7.1
+Minneapolis;6.2
+Ségou;35.5
+Chihuahua;18.4
+Havana;38.2
+Bata;23.6
+City of San Marino;7.6
+Launceston;20.1
+Lisbon;-1.8
+Bamako;8.6
+Praia;35.3
+Austin;-5.5
+Jacksonville;19.9
+Chișinău;16.7
+Riyadh;9.3
+Perth;23.1
+Copenhagen;9.7
+Riga;-1.1
+Anchorage;15.3
+Dushanbe;15.4
+Zürich;6.9
+Nairobi;4.1
+Berlin;8.8
+Prague;16.7
+Sydney;10.0
+Athens;19.9
+Jayapura;20.5
+Tauranga;17.3
+Zürich;-9.6
+Rangpur;14.7
+Washington, D.C.;13.7
+Reykjavík;-1.6
+Helsinki;14.3
+Batumi;30.5
+Houston;38.0
+Baltimore;21.7
+Virginia Beach;22.5
+Tampa;-6.5
+Algiers;14.0
+San Francisco;31.3
+Assab;50.2
+Cairo;28.4
+İzmir;14.5
+Whitehorse;0.6
+Ahvaz;8.6
+Hargeisa;13.8
+Ljubljana;13.0
+Blantyre;12.1
+Athens;24.9
+Cracow;18.3
+Tehran;23.6
+San Antonio;22.7
+Launceston;13.7
+Copenhagen;21.3
+Monaco;0.1
+London;7.0
+Cape Town;23.9
+Frankfurt;-0.6
+Kandi;6.1
+Nashville;21.2
+Ouarzazate;23.3
+Adelaide;16.1
+Manila;34.4
+Philadelphia;23.4
+Yaoundé;11.5
+Phnom Penh;19.7
+La Ceiba;37.2
+Guadalajara;7.6
+San Juan;30.8
+Naha;17.0
+Rangpur;30.0
+Manila;23.8
+Jos;3.4
+Tripoli;26.1
+Niigata;37.8
+Sarajevo;0.3
+Minsk;-13.9
+Busan;22.3
+Edmonton;-7.7
+Busan;19.1
+Alexandria;22.1
+Hargeisa;17.8
+Lomé;13.3
+Yerevan;13.5
+Mek'ele;20.3
+Ljubljana;17.5
+New York City;24.6
+Kathmandu;-5.4
+Marrakesh;35.2
+Indianapolis;7.7
+Marseille;49.4
+Philadelphia;3.8
+Mombasa;14.4
+Tabriz;-0.3
+Dhaka;32.8
+Whitehorse;2.2
+Podgorica;4.4
+Austin;16.8
+Hiroshima;21.6
+Kyiv;-7.4
+Kinshasa;16.4
+Kano;24.9
+Port-Gentil;28.4
+La Paz;25.6
+Stockholm;11.6
+Dikson;-12.4
+Sofia;12.9
+Palmerston North;6.2
+Bamako;27.8
+Zanzibar City;9.8
+Fianarantsoa;31.0
+Mumbai;31.8
+Veracruz;43.9
+Managua;41.7
+Nouadhibou;28.4
+Yaoundé;12.2
+Paris;3.1
+Da Lat;24.1
+Philadelphia;2.8
+San José;15.3
+Anchorage;-11.7
+Petropavlovsk-Kamchatsky;8.8
+Los Angeles;31.9
+Boise;19.0
+Dodoma;20.2
+Reykjavík;3.0
+Melbourne;6.9
+Karachi;32.1
+New Delhi;16.2
+Moncton;-5.7
+Fukuoka;16.4
+San Jose;15.0
+Houston;0.9
+Ljubljana;2.5
+Aden;10.9
+Budapest;10.9
+Harbin;-5.7
+Surabaya;11.1
+Rabat;4.9
+Reggane;32.9
+Batumi;17.1
+Lagos;36.6
+Athens;2.4
+San Salvador;8.0
+Port-Gentil;23.9
+Marrakesh;4.8
+Xi'an;16.9
+Changsha;1.7
+Manama;12.0
+Albuquerque;12.4
+Alexandria;13.1
+Johannesburg;2.4
+Ottawa;-0.3
+Harbin;12.8
+Mogadishu;43.0
+Yinchuan;9.5
+Entebbe;26.9
+Nairobi;11.7
+Asmara;2.1
+Garoua;30.5
+Vaduz;10.3
+Tauranga;29.1
+Singapore;14.5
+Honiara;21.0
+Baghdad;22.0
+Charlotte;20.8
+Medan;30.7
+Perth;19.0
+Lodwar;26.5
+Sapporo;-4.0
+Ouarzazate;6.4
+Guatemala City;16.4
+Lodwar;35.0
+Lviv;-4.8
+Halifax;2.3
+Odienné;21.8
+Oklahoma City;20.7
+Dushanbe;12.6
+Irkutsk;-3.3
+Marrakesh;29.0
+Burnie;10.2
+Riyadh;20.9
+Assab;19.3
+Palmerston North;1.2
+Skopje;16.3
+Dampier;32.8
+Kunming;15.7
+Split;21.0
+Busan;14.5
+Budapest;1.6
+Petropavlovsk-Kamchatsky;7.7
+Manila;38.1
+Anchorage;-0.9
+Mzuzu;14.7
+Skopje;-3.3
+Nakhon Ratchasima;32.4
+Mombasa;10.6
+Luanda;48.4
+Ouagadougou;42.5
+Thiès;19.0
+Honolulu;17.1
+La Paz;32.0
+Yaoundé;36.2
+N'Djamena;30.8
+Baguio;7.6
+St. Louis;4.4
+Tegucigalpa;38.7
+Oulu;3.3
+Libreville;5.1
+Houston;42.8
+Dunedin;33.3
+Tokyo;14.7
+Belgrade;17.7
+Pontianak;25.8
+Kyiv;2.7
+Jakarta;20.2
+Phnom Penh;19.2
+Yangon;11.5
+Dili;29.5
+Kunming;-10.6
+Palmerston North;9.8
+San Antonio;20.8
+Lisbon;15.2
+Berlin;-1.4
+Malabo;15.5
+Kano;30.2
+Riyadh;26.4
+Chiang Mai;39.3
+Riga;5.7
+Guangzhou;38.9
+Kabul;4.6
+Cotonou;37.6
+Budapest;8.5
+Charlotte;13.2
+Saskatoon;7.6
