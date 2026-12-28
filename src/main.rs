@@ -1,5 +1,5 @@
 use std::{
-    collections::HashMap,
+    collections::BTreeMap,
     fs::File,
     io::{BufRead, BufReader},
 };
@@ -9,7 +9,7 @@ use billy::metrics::stats::Stats;
 fn main() {
     let f = File::open("measurements.txt").unwrap();
     let mut f = BufReader::new(f);
-    let mut stats: HashMap<String, Stats> = HashMap::new();
+    let mut stats: BTreeMap<String, Stats> = BTreeMap::new();
 
     for line in f.lines() {
         let l = line.unwrap();
@@ -21,5 +21,17 @@ fn main() {
             .or_default()
             .update(weather);
     }
-    // println!("{:?}", stats.iter().take(5));
+    print!("{{");
+    let mut stats_peak = stats.into_iter().peekable();
+    while let Some((station, stat)) = stats_peak.next() {
+        print!(
+            "{:?}={:?}/{:?}/{:?}",
+            station, stat.min, stat.mean, stat.max
+        );
+
+        if stats_peak.peek().is_some() {
+            print!(", ");
+        }
+    }
+    print!("}}");
 }
