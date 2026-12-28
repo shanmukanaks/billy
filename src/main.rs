@@ -9,11 +9,13 @@ use billy::metrics::stats::Stats;
 
 fn main() {
     let f = File::open("measurements.txt").unwrap();
-    let mut f = BufReader::new(f);
+    let mut f = BufReader::with_capacity(1024, f);
     let mut stats: HashMap<Vec<u8>, Stats> = HashMap::new();
 
-    let mut station = vec![];
-    let mut weather = vec![];
+    let mut station = [b' '; 1024];
+    let mut station_len = 0 as usize;
+    let mut weather = [b' '; 1024];
+    let mut weather_len = 0 as usize;
     let mut toggle = true;
 
     while let Ok(buffer) = f.fill_buf() {
@@ -26,15 +28,15 @@ fn main() {
                 continue;
             } else if b == b'\n' {
                 // println!("station: {:?}", from_utf8(&station));
-                // println!("weather: {:?}", from_utf8(&weather));
+                // println!("weather: {:?}", from_utf8(&weather[..weather_len]));
                 // println!("-------------------------------------------------------");
                 stats
-                    .entry(station)
+                    .entry(station[..station_len].to_vec())
                     .or_default()
-                    .update(from_utf8(&weather).unwrap().parse().unwrap());
+                    .update(from_utf8(&weather[..weather_len]).unwrap().parse().unwrap());
 
-                station = vec![];
-                weather = vec![];
+                station_len = 0;
+                weather_len = 0;
                 toggle = true;
                 continue;
             } else if b == b';' {
@@ -43,9 +45,11 @@ fn main() {
             }
 
             if toggle {
-                station.push(b);
+                station[station_len] = b;
+                station_len += 1;
             } else {
-                weather.push(b);
+                weather[weather_len] = b;
+                weather_len += 1;
             }
         }
 
